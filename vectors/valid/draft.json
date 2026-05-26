@@ -1,0 +1,17 @@
+{
+  "provenance_version": "0.1",
+  "prompt": {
+    "id": "rewrite-assistant",
+    "name": "Rewrite Assistant",
+    "version": "0.1.0",
+    "hash": "sha256:0000000000000000000000000000000000000000000000000000000000000003",
+    "content_uri": "https://example.com/prompts/rewrite-assistant/v0.1.md",
+    "content_type": "text/markdown"
+  },
+  "lineage": {},
+  "authorship": {
+    "created_by": "miz@example.com",
+    "created_at": "2026-05-01T00:00:00Z"
+  },
+  "approval": { "state": "draft" }
+}

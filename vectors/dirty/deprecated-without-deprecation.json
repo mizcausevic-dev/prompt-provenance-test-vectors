@@ -1,0 +1,14 @@
+{
+  "provenance_version": "0.1",
+  "prompt": {
+    "id": "legacy-prompt",
+    "name": "Legacy Prompt",
+    "version": "1.0.0",
+    "hash": "sha256:0000000000000000000000000000000000000000000000000000000000000011",
+    "content_uri": "https://example.com/prompts/legacy-prompt/v1.0.md",
+    "content_type": "text/markdown"
+  },
+  "lineage": {},
+  "authorship": { "created_by": "miz@example.com", "created_at": "2025-01-01T00:00:00Z" },
+  "approval": { "state": "deprecated" }
+}

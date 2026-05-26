@@ -1,0 +1,34 @@
+{
+  "provenance_version": "0.1",
+  "prompt": {
+    "id": "research-assistant",
+    "name": "Research Assistant",
+    "version": "2.0.0",
+    "hash": "sha256:0000000000000000000000000000000000000000000000000000000000000020",
+    "content_uri": "https://example.com/prompts/research-assistant/v2.0.md",
+    "content_type": "text/markdown"
+  },
+  "lineage": {
+    "parent": "research-assistant@1.5.0",
+    "derivation": "tune",
+    "change_summary": "Switched to retrieval-augmented prompting."
+  },
+  "authorship": {
+    "created_by": "miz@example.com",
+    "created_at": "2026-03-01T00:00:00Z",
+    "reviewed_by": ["alex@example.com", "sam@example.com"],
+    "approved_by": "alex@example.com",
+    "approved_at": "2026-03-04T00:00:00Z"
+  },
+  "intent": {
+    "purpose": "Question answering over uploaded PDFs",
+    "in_scope": ["procurement", "vendor diligence"],
+    "out_of_scope": ["legal advice"],
+    "models_supported": ["gpt-4o-mini", "claude-opus-4-7"]
+  },
+  "evaluations": [
+    { "suite": "ragas-faithfulness", "result_uri": "https://example.com/evals/r-2.0.json", "passed": true, "ran_at": "2026-03-03T00:00:00Z", "score": 0.93 },
+    { "suite": "groundedness", "result_uri": "https://example.com/evals/g-2.0.json", "passed": true, "ran_at": "2026-03-03T01:00:00Z" }
+  ],
+  "approval": { "state": "approved", "reason": "Score gates met; reviewed by two peers." }
+}
